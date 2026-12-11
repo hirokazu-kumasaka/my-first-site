@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>はじめての静的ページ</title>
+  <!-- 見た目は style.css、動きは script.js に分けています。
+       将来 PHP にするときも、この HTML / CSS / JavaScript の土台はそのまま使います。 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>はじめての静的ページ</h1>
+    <p><span style="color: #e81b1b;font-family:MS PGothic;font-size:150%">ヒロカズさん</span>の学習用ファーストページです。VS Code + Live Server で表示を確認できます。</p>
+
+    <section>
+      <h2>今日のゴール</h2>
+      <ol>
+        <li>このファイルを VS Code で開いて、Live Server で表示する</li>
+        <li>文字や色を少し変えて、保存したらブラウザが自動更新されるのを確認する</li>
+        <li>Git で記録して GitHub に送り、GitHub Pages で公開する</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>JavaScript の小さな動き</h2>
+      <p>ボタンを押すと数字が増えます。ブラウザ側だけの動きです（保存はされません）。</p>
+      <p>カウント: <strong id="count">0</strong></p>
+      <button id="plus" type="button">+1 する</button>
+    </section>
+
+    <section>
+      <h2>次のステップ（あとで）</h2>
+      <ul>
+        <li>Docker で PHP 8.4 + MySQL 8.4 の環境を作る</li>
+        <li>同じ見た目を PHP で組み立てる</li>
+        <li>Python は別に仮想環境で試す</li>
+      </ul>
+      <p class="note">レンタルサーバーは ConoHa WING（ベーシック想定）に決定済み。契約は年末年始のキャンペーン時期まで待つ方針です。</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

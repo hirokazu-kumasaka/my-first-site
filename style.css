@@ -1,0 +1,35 @@
+/* 見た目の指定だけをここに集めています。HTML の中身と分けておくと、後で直しやすくなります。 */
+body {
+  font-family: sans-serif;
+  line-height: 1.8;
+  margin: 0;
+  background: #f7f7f2;
+  color: #222;
+}
+
+main {
+  max-width: 640px;
+  margin: 2rem auto;
+  padding: 0 1.2rem 3rem;
+}
+
+h1 {
+  border-bottom: 3px solid #2a7f62;
+  padding-bottom: 0.3rem;
+}
+
+h2 {
+  margin-top: 2rem;
+  color: #2a7f62;
+}
+
+button {
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: #555;
+}
